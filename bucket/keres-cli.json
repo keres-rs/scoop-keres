@@ -1,12 +1,12 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "Command-line client for Keres encrypted storage",
   "homepage": "https://github.com/Keres-rs/keres",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Keres-rs/keres/releases/download/v0.8.2/keres-cli-v0.8.2-x86_64-pc-windows-msvc.zip",
-      "hash": "937679814db1a1aa470284037ddce7302caa81ae2d7a436084de6a4b3a19e551"
+      "url": "https://github.com/Keres-rs/keres/releases/download/v0.8.3/keres-cli-v0.8.3-x86_64-pc-windows-msvc.zip",
+      "hash": "6c5cee421bce69eec0affa1c6218026ddc14e272b8c6ee926fdba9723eb1f471"
     }
   },
   "bin": "keres.exe",
